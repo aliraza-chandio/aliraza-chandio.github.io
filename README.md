@@ -1,37 +1,41 @@
-## Welcome to GitHub Pages
+# Ali Raza — Portfolio
 
-You can use the [editor on GitHub](https://github.com/alirazaart/alirazaart.github.io/edit/main/README.md) to maintain and preview the content for your website in Markdown files.
+Original portfolio redesign built with HTML, CSS and vanilla JavaScript, using the real content and assets from the previous Git portfolio.
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+## Run locally
 
-### Markdown
+Open `index.html` directly, or use VS Code Live Server.
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+## Real data source
 
-```markdown
-Syntax highlighted code block
+`js/config.js` contains the data migrated from the previous portfolio:
+- Ali Raza profile/contact details
+- Social profiles
+- 53 projects with original project images and links
+- 8 development areas
+- 7 experience entries
+- 3 education entries
+- 3 online certifications
+- 25 technologies/tools
 
-# Header 1
-## Header 2
-### Header 3
+No testimonial, pricing, article, project-year, technology-per-project, or case-study details were invented because those details were not present in the supplied Git project.
 
-- Bulleted
-- List
+## Structure
 
-1. Numbered
-2. List
+- `index.html` — page structure and SEO metadata
+- `css/style.css` — main design system and layout
+- `css/responsive.css` — responsive behavior
+- `css/animations.css` — CSS animation helpers and reduced-motion rules
+- `js/config.js` — migrated portfolio data
+- `js/navigation.js` — sticky header and mobile navigation
+- `js/projects.js` — project filtering and modal
+- `js/contact.js` — validation and mailto email-draft behavior
+- `js/animations.js` — GSAP, ScrollTrigger and Lenis integration
+- `js/main.js` — rendering, counters, custom cursor, system map and scroll progress
+- `images/projects/` — original project images
+- `images/profile/` — profile image
+- `images/certification/` — certification images
 
-**Bold** and _Italic_ and `Code` text
+## Missing content that can be added later
 
-[Link](url) and ![Image](src)
-```
-
-For more details see [Basic writing and formatting syntax](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
-
-### Jekyll Themes
-
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/alirazaart/alirazaart.github.io/settings/pages). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
-
-### Support or Contact
-
-Having trouble with Pages? Check out our [documentation](https://docs.github.com/categories/github-pages-basics/) or [contact support](https://support.github.com/contact) and we’ll help you sort it out.
+If supplied, the design can also support real testimonials, pricing/engagement details, blog articles, personal process steps, and detailed project case studies.
