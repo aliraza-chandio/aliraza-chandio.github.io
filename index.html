@@ -9,7 +9,9 @@
   <meta property="og:description" content="Senior Software Engineer | Laravel | Shopify | Web Applications | E-commerce" />
   <meta property="og:image" content="images/profile/ali-raza.webp" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" href="favicon.png" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -119,6 +121,19 @@ img{max-width:100%;display:block}
 .cv-download{background:var(--accent);color:#fff;border-color:var(--accent)}
 .cv-download:hover{background:#233a5b;border-color:#233a5b}
 .cv-download:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px}
+
+/* Header CV download: keep it visible even when desktop navigation is hidden. */
+.header-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.header-actions .cta-btn{white-space:nowrap;padding:10px 14px;font-size:.88rem;min-height:44px}
+.header-cv-download svg{flex-shrink:0}
+.header-actions .cta-btn:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px}
+@media (max-width: 1160px){.nav{display:none}}
+@media (max-width: 520px){
+  .header-inner{gap:10px}
+  .header-actions .cta-btn:not(.header-cv-download){display:none}
+  .header-actions .cta-btn{padding:10px 12px;font-size:.85rem;gap:6px}
+  .brand{white-space:nowrap}
+}
 </style>
 </head>
 <body>
@@ -133,7 +148,10 @@ img{max-width:100%;display:block}
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="cta-btn" href="mailto:aliraza.pksol@gmail.com">Let's Talk ↗</a>
+      <div class="header-actions">
+        <a class="cta-btn" href="mailto:aliraza.pksol@gmail.com">Let's Talk ↗</a>
+        <a class="cta-btn cv-download header-cv-download" href="documents/Ali_Raza_Professional_CV_Full_Projects.pdf" download="Ali_Raza_Professional_CV_Full_Projects.pdf">Download CV <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></a>
+      </div>
     </div>
   </header>
 
