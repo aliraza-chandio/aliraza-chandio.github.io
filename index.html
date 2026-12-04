@@ -135,6 +135,20 @@ img{max-width:100%;display:block}
   .header-actions .cta-btn{padding:10px 12px;font-size:.85rem;gap:6px}
   .brand{white-space:nowrap}
 }
+
+/* About: balance the editorial bio with the development areas panel. */
+.about-panel{display:flex;flex-direction:column;min-width:0}
+.about-story p{margin:0 0 16px;line-height:1.65;overflow-wrap:break-word}
+.about-story p:first-child{margin-top:4px}
+.about-story strong{font-weight:800;color:var(--text)}
+.about-principles{margin-top:auto;padding-top:20px;border-top:1px solid var(--line)}
+.about-principle{display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;padding:9px 0}
+.about-principle+ .about-principle{border-top:1px solid var(--line)}
+.about-principle>span{font-family:"IBM Plex Mono",monospace;color:var(--accent-2);font-size:.75rem;padding-top:3px}
+.about-principle strong{font-size:.95rem;line-height:1.35;display:block}
+.about-principle p{font-size:.88rem;line-height:1.5;color:var(--muted);margin:3px 0 0}
+@media(max-width:1024px){.about-principles{margin-top:8px}}
+
 </style>
 </head>
 <body>
@@ -216,11 +230,21 @@ img{max-width:100%;display:block}
 
     <section class="section" id="about">
       <div class="shell grid-2">
-        <div class="panel">
+        <div class="panel about-panel">
           <div class="kicker mono">02 / ABOUT</div>
           <h3>Engineering With Purpose</h3>
-          <p>Experienced Software Engineer with 7+ years in Laravel and 4+ years in Shopify development, focused on building high-performance web applications and e-commerce solutions.</p>
-          <p>Detail-oriented, results-driven, and passionate about delivering innovative, user-focused software.</p>
+          <div class="about-story">
+            <p>I'm a Senior Software Engineer based in Karachi, Pakistan, with <strong>7+ years of experience in Laravel and 4+ years in Shopify development.</strong> I build reliable, scalable web applications and e-commerce solutions that connect business requirements with practical technology.</p>
+            <p>My experience spans full-stack development, custom Shopify apps and themes, backend systems, API integrations, and WordPress and WooCommerce customization. I work with PHP, JavaScript, React and Node.js to create solutions tailored to the needs of each project.</p>
+            <p>Throughout my career, I've worked on projects across education, e-commerce and business services. My portfolio includes university admission websites, educational platforms, Shopify applications, Android apps and interactive product configurators, including the Spiegelmax 3D Configurator.</p>
+            <p>Beyond writing code, I focus on understanding the problem, simplifying complex workflows and creating software that is easy to use and maintain. I value clear communication, thoughtful technical decisions and attention to detail.</p>
+          </div>
+          <div class="about-principles">
+            <div class="kicker mono">MY APPROACH</div>
+            <div class="about-principle"><span aria-hidden="true">01</span><div><strong>Build for real needs</strong><p>Practical solutions aligned with business and user requirements.</p></div></div>
+            <div class="about-principle"><span aria-hidden="true">02</span><div><strong>Engineer for the long term</strong><p>Clean architecture, maintainability and performance.</p></div></div>
+            <div class="about-principle"><span aria-hidden="true">03</span><div><strong>Keep the experience simple</strong><p>Intuitive interfaces and straightforward workflows.</p></div></div>
+          </div>
         </div>
         <div class="panel">
           <div class="kicker mono">DEVELOPMENT AREAS</div>
